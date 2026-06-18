@@ -1,0 +1,10 @@
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+sql
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
